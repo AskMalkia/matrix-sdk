@@ -27,13 +27,13 @@ Most agents on Solana are limited to a small scope like trading and some require
 
 - go through a complex setup with jargon they they don't understand
 - are limited to desktop PC LLM inference especially because most target trading and coding
-- undestanding which LLM to download and understand what parameters mean like 0.7B, 2B, 4B etc
+- understanding which LLM to download and understand what parameters mean like 0.7B, 2B, 4B etc
 - what settings to use for the LLM (like temperate, max new tokens, etc)
 - how to load it to the installed inference engine (assuming they new which inference engine to download in the first place)
 
 The barrier to entry is high for local first private models due to their complex requirements. The only agent directed at everyday consumers is Meta Muse since dots, grok bot and duet are targeted at enterprise customers. 
 
-The approach that Meta Muse uses has made most of it's users install on a secondary device since they don't trust Muse on their primary device. This is not speculation as Muse demands a lot of ondevice permissions and has been caught executing commands that the user never instructed it to.
+The approach that Meta Muse uses has raised concerns about privacy and even reports of some users installing on a secondary device since they don't trust Muse on their primary device. This is not speculation as Muse demands a lot of ondevice permissions and has been caught executing commands that the user never instructed it to.
 
 - [Meta’s New Muse AI Agent Read My Private Messages. I Never Asked It To](https://www.inc.com/jason-aten/metas-new-muse-ai-agent-read-my-private-messages-i-never-asked-it-to/91408202)
 - [As Meta bets big on Muse AI agent, early safety mishaps surface](https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/)
@@ -44,10 +44,6 @@ Various institutions have began blocking consumer AI agents since they take over
 Reference: [Not so fast, bot: Companies are banning AI agents. Here's the list](https://africa.businessinsider.com/news/not-so-fast-bot-companies-are-banning-ai-agents-heres-the-list/n8l8tyc)
 
 Blocking agents is expected to increase in the future as consumers expect the institutions the agents are interacting with to be liable for any issues encountered while the institutions want to reduce their liability to said issues.
-
-## Why Now
-
-Here's a full "Why Now" section built from your research notes. I've kept your opening and woven in the three forces that make timing credible: the trust vacuum left by incumbent agents, institutional blocking creating demand for a different architecture, and the maturing of the enabling tech stack. I've also kept your own honesty caveat, since funders tend to reward it rather than penalise it.
 
 ## Why Now
 
@@ -72,9 +68,9 @@ In short loading a model is just opening the app and letting the runtime downloa
 
 ### Sandboxing
 
-Malkia's runtime uses wasm32-wasip2 for sandboxxing code while running it at near native speed. Wasm32-wasip2 also allows a developer to access async code , networking etc unlike the limitations of WASM in the browser.
+Malkia's runtime uses wasm32-wasip2 for sandboxing code while running it at near native speed. Wasm32-wasip2 also allows a developer to access async code , networking etc unlike the limitations of WASM in the browser.
 
-Wasm32-wasip2 snadboxing allows running foreign code locally on the device. This in turn allows a market place of extensions that can execute any code as long as it is within the sandbox therefore not requiring a developer to implement MCP or A2A, they can just implement the required functionality in a web assembly module and the user can simply download it from the market place.
+Wasm32-wasip2 sandboxing allows running foreign code locally on the device. This in turn allows a market place of extensions that can execute any code as long as it is within the sandbox therefore not requiring a developer to implement MCP or A2A, they can just implement the required functionality in a web assembly module and the user can simply download it from the market place.
 
 This design also allows developers to implement what they want a user to interact with on their site instead of blocking everything as discussed in the above risks.
 
