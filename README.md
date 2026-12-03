@@ -1,5 +1,6 @@
 # matrix-sdk
 > The SDK for the Malkia AI assistant
+> [X @MalkiaAssistant](https://x.com/malkiaassistant)
 
 **ALPHA WASI EXTENSION TOOL CALLING VIDEO DEMO**
 ![Video Demo](./Screencast.gif)
